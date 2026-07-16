@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Archivo, Yellowtail, Hanken_Grotesk } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const archivo = Archivo({
@@ -38,6 +39,7 @@ export default function RootLayout({
     >
       <body className="antialiased font-[family-name:var(--font-hanken)] bg-[#f6efe0] text-[#2a1f18]">
         {children}
+        <Analytics />
       </body>
     </html>
   );
